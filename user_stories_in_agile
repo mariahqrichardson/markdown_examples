@@ -1,0 +1,68 @@
+# User Stories in Agile
+
+By: Mariah Q. Richardson  
+
+In Agile, user stories are more than a way to capture tasks—they’re a tool to align **people, process, and purpose**. When done right, user stories help teams understand not just *what* to build, but *why it matters* and *who it impacts*.  
+
+---
+
+## Why User Stories Matter
+1. **They Keep People at the Center**  
+   Every story starts with a user. By framing work around their needs, teams stay focused on delivering value.  
+
+2. **They Guide the Process**  
+   Stories break work into manageable, testable pieces. This makes planning, estimating, and iteration more effective.  
+
+3. **They Connect to Purpose**  
+   A well-written story ties directly to the “why,” helping stakeholders see how work supports larger goals.  
+
+---
+
+##  Structure of a User Story
+The classic format:  
+> **As a** [type of user],  
+> **I want** [an action or feature],  
+> **so that** [a benefit or reason].  
+
+---
+
+## Example User Stories
+
+### For a Task Management App
+- **As a** busy professional,  
+  **I want** to set reminders for tasks,  
+  **so that** I don’t miss deadlines.  
+
+- **As a** team member,  
+  **I want** to assign tasks to colleagues,  
+  **so that** we can collaborate effectively.  
+
+- **As a** project manager,  
+  **I want** to view progress reports,  
+  **so that** I can keep stakeholders informed.  
+
+---
+
+## Acceptance Criteria (Example)
+For the reminder feature:
+- [x] User can set a due date and time  
+- [x] Notification is sent before the due date  
+- [ ] User can snooze or dismiss the reminder  
+
+---
+
+## Three Easy Things to Remember
+1. Keep it **short and clear** (one need per story)  
+2. Focus on the **user’s perspective**, not the system’s  
+3. Always include the **why** (purpose/value)  
+
+---
+
+## Next Steps
+- Write your own user stories in this format  
+- Practice adding acceptance criteria  
+- Use stories to guide sprint planning  
+
+---
+
+https://dillinger.io/
